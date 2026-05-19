@@ -1,0 +1,26 @@
+{
+  "name": "salon-flow-pro",
+  "version": "1.0.0",
+  "description": "Complete salon management system designed specifically for beauty clinics and eyelash salons in Japan",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.15.0",
+    "firebase": "^10.5.0",
+    "@revenuecat/purchases-js": "^2.0.0",
+    "react-big-calendar": "^1.8.5",
+    "recharts": "^2.8.0",
+    "lucide-react": "^0.287.0",
+    "date-fns": "^2.30.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.0.3",
+    "vite": "^4.4.5"
+  }
+}
